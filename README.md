@@ -19,13 +19,15 @@ proot-distro install -n myubuntu ~/ubuntu-questing-aarch64-pd-v4.37.0.tar.xz
 
 ´´´bash  
 
-proot-distro install -n myalpine https://github.com/Ls-WanMeng/Termux-aarch64-pd-ProotDistro/releases/download/20261113/alpine-aarch64-pd-v3.24.4.tgz
+proot-distro install -n myalpine https://github.com/Ls-WanMeng/Termux-aarch64-pd-ProotDistro/releases/download/20261113/alpine-aarch64-pd-v3.24.4.tgz  
+
 ´´´  
 
 *国内镜像*  
 
 ´´´bash  
 
-proot-distro install -n myalpine https://gitfast.netlify.app/api?url=https://github.com/Ls-WanMeng/Termux-aarch64-pd-ProotDistro/releases/download/20261113/alpine-aarch64-pd-v3.24.4.tgz
+proot-distro install -n myalpine https://gitfast.netlify.app/api?url=https://github.com/Ls-WanMeng/Termux-aarch64-pd-ProotDistro/releases/download/20261113/alpine-aarch64-pd-v3.24.4.tgz  
+
 ´´´
 
