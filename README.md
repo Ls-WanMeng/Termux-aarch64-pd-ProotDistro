@@ -8,14 +8,14 @@ Termux虚拟化系统(aarch64 架构)本地tar.xz
 proot-distro install -n [容器名字]  [本地tgz路径/链接]  
 ´´´
 
-示例：  
+### 示例：  
 **手动下载仓库包**  
 ´´´bash  
 
 proot-distro install -n myubuntu ~/ubuntu-questing-aarch64-pd-v4.37.0.tar.xz  
 ´´´  
 
-**直接拼接仓库链接**  
+### 直接拼接仓库链接  
 
 ´´´bash  
 
@@ -23,7 +23,7 @@ proot-distro install -n myalpine https://github.com/Ls-WanMeng/Termux-aarch64-pd
 
 ´´´  
 
-*国内镜像*  
+### 国内镜像  
 
 ´´´bash  
 
